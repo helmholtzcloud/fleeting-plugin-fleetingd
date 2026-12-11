@@ -3,7 +3,7 @@ module github.com/helmholtzcloud/fleeting-plugin-fleetingd
 go 1.27
 
 require (
-	github.com/diskfs/go-diskfs v1.9.4
+	github.com/diskfs/go-diskfs v1.9.5
 	github.com/hashicorp/go-hclog v1.6.3
 	gitlab.com/gitlab-org/fleeting/fleeting v0.0.0-20261020080233-69c97f7b8a09
 	golang.org/x/crypto v0.60.0
